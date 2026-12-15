@@ -2,8 +2,8 @@ I build TypeScript backends and keep them running in production. Most of my code
 
 ### Projects
 
-- [imaseoul.com](https://imaseoul.com) shows visitors what is happening in Seoul today: road closures, weather warnings, crowds, performances and airport queues, each with its source and timestamp. Available in Korean, English and Japanese. Runs on Render, Turso and Cloudflare Workers.
-- [meilleur-art.studio](https://meilleur-art.studio) is the site for Meilleur Ensemble, a classical music performance company. During its LP concerts, a live board on the site collects audience stories and song requests.
+- [imaseoul.com](https://imaseoul.com) helps visitors to Seoul, mainly from Japan, on the day they fly home: Incheon security lines, flights to Japan and the airport railroad, plus crowds, events and safety alerts in the city. Every value comes from a public agency with its source and timestamp. Since November 2026 it has recorded those values every 10 minutes, so it can say when a line is shorter than usual. Japanese, Korean and English. Runs on Render, Turso and Cloudflare Workers.
+- [meilleur-art.studio](https://meilleur-art.studio) is the official website of Meilleur Ensemble, a classical music performance company. I built it to the director's brief: concert pages in Korean and English, and a live board where the host receives audience stories and song requests during a show.
 
 ### Writing (in Korean)
 
